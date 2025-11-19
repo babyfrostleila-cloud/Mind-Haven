@@ -1,0 +1,7 @@
+{
+  "name": "Mind Haven",
+  "description": "An elite AI-powered mental health companion featuring personalized therapy, media generation, and wellness tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
